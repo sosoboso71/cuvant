@@ -1,0 +1,72 @@
+ /* ============================
+      FUNDAL GENERAL
+============================ */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+
+
+/* ============================
+      PROPOZIȚIA PRINCIPALĂ
+============================ */
+
+#sentence-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 55px;
+    font-weight: 900;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 0 0 25px #ffffff;
+    max-width: 90%;
+    line-height: 1.2;
+}
+
+
+/* ============================
+      TIMER (CEASUL)
+============================ */
+
+#timer {
+    position: fixed;
+    top: calc(50% - 120px); /* deasupra propoziției */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 70px;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 0 0 25px #ffffff;
+}
+
+
+/* ============================
+      INFO PANEL (ANUNȚURI)
+============================ */
+
+#info-panel {
+    position: fixed;
+    top: calc(50% - 40px); /* FIX SUB TIMER */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 20px 35px;
+    background: rgba(0,0,0,0.55);
+    border-radius: 12px;
+    font-size: 38px;
+    font-weight: 900;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 25px #ffffff;
+    max-width: 90%;
+    white-space: normal;
+    line-height: 1.2;
+}

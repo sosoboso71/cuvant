@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghiceste Cuvântul</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: transparent;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        #sentence-box {
+            font-size: 42px;
+            font-weight: bold;
+            margin-top: 40px;
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        #timer {
+            font-size: 32px;
+            margin-top: 20px;
+            text-shadow: 0 0 10px #ffcc00;
+        }
+
+        #info-panel {
+            position: absolute;
+            top: 70%;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 20px 30px;
+            background: rgba(0,0,0,0.6);
+            border-radius: 10px;
+            font-size: 28px;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            text-shadow: 0 0 10px #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="sentence-box">Se încarcă...</div>
+    <div id="timer"></div>
+    <div id="info-panel"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
